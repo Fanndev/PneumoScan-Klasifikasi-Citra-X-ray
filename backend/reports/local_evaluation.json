@@ -1,0 +1,156 @@
+{
+  "model_version": "densenet121-plain-20261221T220743Z",
+  "created_at": "2026-12-21T22:26:05.655882+00:00",
+  "source": "DenseNet validation-selected experiment; same development test reused",
+  "train_images": 4172,
+  "validation_images": 1044,
+  "selection_images": 521,
+  "calibration_images": 523,
+  "test_images": 624,
+  "epochs_completed": 1,
+  "best_epoch": 1,
+  "accuracy": 0.907051282051282,
+  "balanced_accuracy": 0.8854700854700854,
+  "confusion_matrix": [
+    [
+      187,
+      47
+    ],
+    [
+      11,
+      379
+    ]
+  ],
+  "matrix_rows": "true class",
+  "matrix_columns": "predicted class",
+  "class_names": [
+    "NORMAL",
+    "PNEUMONIA"
+  ],
+  "per_class": {
+    "NORMAL": {
+      "precision": 0.9444444444444444,
+      "recall": 0.7991452991452992,
+      "f1": 0.8657407407407407,
+      "support": 234
+    },
+    "PNEUMONIA": {
+      "precision": 0.8896713615023474,
+      "recall": 0.9717948717948718,
+      "f1": 0.9289215686274509,
+      "support": 390
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "accuracy": 0.9887344241142273,
+      "loss": 0.0619262158870697,
+      "val_accuracy": 0.9366602897644043,
+      "val_loss": 0.16216494143009186
+    }
+  ],
+  "architecture": "DenseNet121 ImageNet, plain view, fine_tuned_top_35_layers_bn_frozen, balanced head",
+  "parameter_count": 7105283,
+  "training_method": "four weighted frozen-feature heads; optional top-block fine-tuning; candidate and operating point chosen using validation only",
+  "decision_policy": {
+    "method": "normal_specificity_at_recall_floor",
+    "raw_pneumonia_threshold": 0.41397120930754266,
+    "logit_margin_cutoff": -0.3475724905729294,
+    "embedded_in_model": true,
+    "implementation": "fixed output logit bias shift followed by softmax; served label is argmax",
+    "calibration_images": 523,
+    "minimum_calibration_pneumonia_recall": 0.95,
+    "selection_objective": "maximize NORMAL recall subject to PNEUMONIA recall >= .95; then maximize pneumonia recall",
+    "clinical_threshold": false
+  },
+  "selection_metrics": {
+    "accuracy": 0.9788867562380038,
+    "balanced_accuracy": 0.9857142857142858,
+    "confusion_matrix": [
+      [
+        136,
+        0
+      ],
+      [
+        11,
+        374
+      ]
+    ],
+    "matrix_rows": "true class",
+    "matrix_columns": "predicted class",
+    "class_names": [
+      "NORMAL",
+      "PNEUMONIA"
+    ],
+    "per_class": {
+      "NORMAL": {
+        "precision": 0.9251700680272109,
+        "recall": 1.0,
+        "f1": 0.9611307420494699,
+        "support": 136
+      },
+      "PNEUMONIA": {
+        "precision": 1.0,
+        "recall": 0.9714285714285714,
+        "f1": 0.9855072463768115,
+        "support": 385
+      }
+    }
+  },
+  "calibration_metrics": {
+    "accuracy": 0.9674952198852772,
+    "balanced_accuracy": 0.9756249763624674,
+    "confusion_matrix": [
+      [
+        136,
+        1
+      ],
+      [
+        16,
+        370
+      ]
+    ],
+    "matrix_rows": "true class",
+    "matrix_columns": "predicted class",
+    "class_names": [
+      "NORMAL",
+      "PNEUMONIA"
+    ],
+    "per_class": {
+      "NORMAL": {
+        "precision": 0.8947368421052632,
+        "recall": 0.9927007299270073,
+        "f1": 0.9411764705882353,
+        "support": 137
+      },
+      "PNEUMONIA": {
+        "precision": 0.9973045822102425,
+        "recall": 0.9585492227979274,
+        "f1": 0.9775429326287978,
+        "support": 386
+      }
+    }
+  },
+  "comparison": {
+    "baseline_version": "mobilenetv2-balanced-20261221T214827Z",
+    "baseline_accuracy": 0.8701923076923077,
+    "baseline_confusion_matrix": [
+      [
+        156,
+        78
+      ],
+      [
+        3,
+        387
+      ]
+    ],
+    "normal_false_positives_before": 78,
+    "normal_false_positives_after": 47,
+    "pneumonia_false_negatives_before": 3,
+    "pneumonia_false_negatives_after": 11
+  },
+  "limitations": "Test reused for development; not external validation. Validation split per image, not patient. Softmax scores after operating-point correction are not calibrated diagnostic probabilities.",
+  "deployed": true,
+  "target_over_90_met": true
+}

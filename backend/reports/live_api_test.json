@@ -1,0 +1,80 @@
+{
+  "model_version": "densenet121-plain-20261221T220743Z",
+  "endpoint": "http://127.0.0.1:3000/api/predict",
+  "examples": [
+    {
+      "file": "test/NORMAL/IM-0001-0001.jpeg",
+      "actual": "NORMAL",
+      "label": "NORMAL",
+      "scores": {
+        "NORMAL": 0.9983150959014893,
+        "PNEUMONIA": 0.0016849602106958628
+      },
+      "mode": "model",
+      "model_version": "densenet121-plain-20261221T220743Z",
+      "elapsed_seconds": 1.282
+    },
+    {
+      "file": "test/NORMAL/IM-0003-0001.jpeg",
+      "actual": "NORMAL",
+      "label": "NORMAL",
+      "scores": {
+        "NORMAL": 0.9907777309417725,
+        "PNEUMONIA": 0.009222229942679405
+      },
+      "mode": "model",
+      "model_version": "densenet121-plain-20261221T220743Z",
+      "elapsed_seconds": 0.796
+    },
+    {
+      "file": "test/NORMAL/IM-0005-0001.jpeg",
+      "actual": "NORMAL",
+      "label": "NORMAL",
+      "scores": {
+        "NORMAL": 0.9952045679092407,
+        "PNEUMONIA": 0.004795486107468605
+      },
+      "mode": "model",
+      "model_version": "densenet121-plain-20261221T220743Z",
+      "elapsed_seconds": 0.8
+    },
+    {
+      "file": "test/PNEUMONIA/person100_bacteria_475.jpeg",
+      "actual": "PNEUMONIA",
+      "label": "PNEUMONIA",
+      "scores": {
+        "NORMAL": 0.0033302842639386654,
+        "PNEUMONIA": 0.9966697096824646
+      },
+      "mode": "model",
+      "model_version": "densenet121-plain-20261221T220743Z",
+      "elapsed_seconds": 0.761
+    },
+    {
+      "file": "test/PNEUMONIA/person100_bacteria_477.jpeg",
+      "actual": "PNEUMONIA",
+      "label": "PNEUMONIA",
+      "scores": {
+        "NORMAL": 0.00011759198969230056,
+        "PNEUMONIA": 0.9998823404312134
+      },
+      "mode": "model",
+      "model_version": "densenet121-plain-20261221T220743Z",
+      "elapsed_seconds": 0.777
+    },
+    {
+      "file": "test/PNEUMONIA/person100_bacteria_478.jpeg",
+      "actual": "PNEUMONIA",
+      "label": "PNEUMONIA",
+      "scores": {
+        "NORMAL": 0.00045538187259808183,
+        "PNEUMONIA": 0.9995445609092712
+      },
+      "mode": "model",
+      "model_version": "densenet121-plain-20261221T220743Z",
+      "elapsed_seconds": 0.74
+    }
+  ],
+  "invalid_image_status": 422,
+  "passed": true
+}

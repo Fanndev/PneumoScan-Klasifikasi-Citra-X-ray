@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env*
+!.env.example
+.keras/
+*.keras
+*.h5
+*.zip
+dataset_uas_deeplearning/
+backend/models/*.json
+backend/reports/training-*/
+backend/reports/training_status.json
+kaggle.json

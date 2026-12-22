@@ -1,0 +1,1 @@
+Model hasil pelatihan ditempatkan di folder ini: `model_klasifikasi_pneumonia.keras`, `model_metadata.json`, dan `inference_reference.json`. Artefak tidak disertakan di Git. Lihat [panduan integrasi](../../INTEGRASI_MODEL.md).

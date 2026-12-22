@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-12-21T22:50:13.451591+00:00",
+  "source_manifest": "training-densenet-20261221T220743Z/split_manifest.json",
+  "counts": {
+    "train": {
+      "PNEUMONIA": 3104,
+      "NORMAL": 1068
+    },
+    "selection": {
+      "NORMAL": 136,
+      "PNEUMONIA": 385
+    },
+    "calibration": {
+      "NORMAL": 137,
+      "PNEUMONIA": 386
+    },
+    "test": {
+      "NORMAL": 234,
+      "PNEUMONIA": 390
+    }
+  },
+  "images_audited": 5840,
+  "bytes_read": 1233452367,
+  "unreadable_images": [],
+  "exact_duplicate_groups": 30,
+  "cross_split_exact_duplicate_groups": 9,
+  "filename_grouping_rule": "person<number>_ prefix for pneumonia; IM-<number>- or NORMAL2-IM-<number>- prefix for NORMAL; hints only, not clinically verified patient identity",
+  "unmatched_filename_count": 0,
+  "cross_split_filename_groups": 614,
+  "cross_split_filename_groups_involving_test": 170,
+  "limitations": "Byte hashes do not detect recompressed, cropped, or otherwise similar images. Filename prefixes do not prove or exclude shared patients. Labels are folder labels, not radiologist-reviewed by this project.",
+  "cross_split_exact_duplicate_combinations": {
+    "selection+train": 6,
+    "calibration+train": 3
+  },
+  "cross_split_exact_duplicate_groups_involving_test": 0,
+  "publication_note": "Aggregate audit summary; per-file duplicate details remain in the original local project."
+}
